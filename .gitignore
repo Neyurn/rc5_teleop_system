@@ -1,0 +1,18 @@
+# ROS 2 / colcon
+build/
+install/
+log/
+# Python
+__pycache__/
+*.pyc
+# ESP32 / PlatformIO / Arduino build
+.pio/
+# Editor
+.vscode/
+.idea/
+# Rác Windows
+*:Zone.Identifier
+Thumbs.db
+desktop.ini
+# File nén lớn
+*.zip

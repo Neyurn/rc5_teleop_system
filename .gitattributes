@@ -1,0 +1,3 @@
+# Giữ nguyên byte file PAC (encoding + CRLF của WINCAPS), git không được đụng vào
+*.pac -text
+*.PAC -text
